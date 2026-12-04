@@ -74,6 +74,8 @@ print("Predicted Result:",y_prednew)
 ```
 
 ## Output:
+<img width="938" height="349" alt="image" src="https://github.com/user-attachments/assets/60f4c5b4-20b0-4e92-8792-01613482dd09" />
+
 <img width="655" height="167" alt="image" src="https://github.com/user-attachments/assets/231573ef-c6e7-4233-909f-de03ced5603c" />
 
 
